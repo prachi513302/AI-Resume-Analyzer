@@ -49,6 +49,8 @@ Database: SQLite (development), PostgreSQL (production)
 File Processing: PyPDF2, python-docx
 AI Integration: External API (e.g., Groq API)
 Deployment: Render
+
+
 System Workflow
 User uploads a resume
 The system extracts text from the file
